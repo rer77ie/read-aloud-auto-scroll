@@ -1,0 +1,2 @@
+# Privacy
+This extension performs local DOM navigation on chatgpt.com. It does not collect, store, or transmit personal data, conversation content, credentials, browsing history, or audio. It has no analytics, backend, external dependencies, or network requests of its own. It does not alter ChatGPT's native audio playback. The browser grants site access to chatgpt.com so the content script can detect the native button and locate its associated response.
